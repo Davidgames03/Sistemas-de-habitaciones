@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<body>
+
+  <div class="barra-nav">
+    <strong>Sistema de Habitaciones</strong>
+    <div>
+      <a href="Catalogo.html">Catálogo</a>
+      <a href="Registro.html">Registrarse</a>
+    </div>
+  </div>
+
+  <div class="contenedor-chico">
+    <h1>Iniciar Sesión</h1>
+
+    <!-- Aviso para errores -->
+    <div id="mensaje-error" class="alerta oculto"></div>
+
+    <!-- Formulario de inicio de sesión -->
+    <form id="form-login">
+      <div class="campo">
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" maxlength="120" placeholder="Ej. alumno@ceti.mx">
+      </div>
+
+      <div class="campo">
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" maxlength="100" placeholder="Ingresa tu contraseña">
+      </div>
+
+      <button type="submit" class="btn-ancho">Entrar</button>
+    </form>
+
+    <p class="enlace-alterno">
+      ¿Aún no tienes cuenta? <a href="Registro.html">Regístrate aquí</a>
+    </p>
+  </div>
+
+  <script src="JS/Login.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrador</title>
+  <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<body>
+
+  <div class="barra-nav">
+    <strong>Panel de Administrador</strong>
+    <div>
+      <a href="Catalogo.html">Ver Catálogo</a>
+      <a href="#" id="btn-logout">Cerrar Sesión</a>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <h1 id="titulo-form">Agregar Nueva Habitación</h1>
+
+    <!-- Avisos de error o éxito -->
+    <div id="mensaje-error" class="alerta oculto"></div>
+    <div id="mensaje-exito" class="alerta-exito oculto"></div>
+
+    <!-- Formulario para agregar o editar habitaciones -->
+    <form id="form-habitacion">
+      <input type="hidden" id="habitacion-id">
+
+      <div class="campo">
+        <label for="numero">Número de habitación:</label>
+        <input type="text" id="numero" maxlength="20" placeholder="Ej. 105">
+      </div>
+
+      <div class="campo">
+        <label for="tipo">Tipo:</label>
+        <select id="tipo">
+          <option value="">Seleccionar:</option>
+          <option value="Sencilla">Sencilla</option>
+          <option value="Doble">Doble</option>
+          <option value="Suite">Suite</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="capacidad">Capacidad (personas):</label>
+        <input type="number" id="capacidad" min="1" max="10">
+      </div>
+
+      <div class="campo">
+        <label for="precio">Precio por noche ($):</label>
+        <input type="number" id="precio" step="0.01" min="1">
+      </div>
+
+      <div class="campo">
+        <label for="estado">Estado:</label>
+        <select id="estado">
+          <option value="Disponible">Disponible</option>
+          <option value="Mantenimiento">Mantenimiento</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="descripcion">Descripción:</label>
+        <input type="text" id="descripcion" placeholder="Ej. Cama matrimonial, Wi-Fi y TV">
+      </div>
+
+      <div class="acciones-form">
+        <button type="submit" id="btn-guardar">Guardar Habitación</button>
+        <button type="button" id="btn-cancelar" class="btn-gris oculto">Cancelar</button>
+      </div>
+    </form>
+
+    <h2>Inventario de Habitaciones</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Número</th>
+          <th>Tipo</th>
+          <th>Capacidad</th>
+          <th>Precio</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-habitaciones"></tbody>
+    </table>
+
+    <h2>Todas las Reservaciones</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Cliente</th>
+          <th>Habitación</th>
+          <th>Entrada</th>
+          <th>Salida</th>
+          <th>Total</th>
+          <th>Estado</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-reservas"></tbody>
+    </table>
+  </div>
+
+  <script src="JS/PanelAdmin.js"></script>
+</body>
+</html>

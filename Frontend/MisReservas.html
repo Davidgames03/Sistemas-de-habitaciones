@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Reservaciones</title>
+  <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<body>
+
+  <div class="barra-nav">
+    <strong>Sistema de Habitaciones</strong>
+    <div id="menu-navegacion"></div>
+  </div>
+
+  <div class="contenedor">
+    <h1>Mis Reservaciones</h1>
+    <p>Nota: Las cancelaciones solo están permitidas con al menos 24 horas de anticipación.</p>
+
+    <!-- Avisos de error o éxito -->
+    <div id="mensaje-error" class="alerta oculto"></div>
+    <div id="mensaje-exito" class="alerta-exito oculto"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Habitación</th>
+          <th>Tipo</th>
+          <th>Entrada</th>
+          <th>Salida</th>
+          <th>Total</th>
+          <th>Estado</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-mis-reservas"></tbody>
+    </table>
+  </div>
+
+  <script src="JS/MisReservas.js"></script>
+</body>
+</html>

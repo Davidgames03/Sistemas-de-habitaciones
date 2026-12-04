@@ -1,0 +1,258 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  color: #333;
+}
+
+/* Barra superior de navegación */
+.barra-nav {
+  background-color: #2c3e50;
+  color: white;
+  padding: 14px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.barra-nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.barra-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 960px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-chico {
+  max-width: 480px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+/* Formularios */
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.acciones-form {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 9px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.btn-ancho {
+  width: 100%;
+}
+
+.btn-verde {
+  background-color: #28a745;
+}
+
+.btn-verde:hover {
+  background-color: #218838;
+}
+
+.btn-gris {
+  background-color: #6c757d;
+}
+
+.btn-gris:hover {
+  background-color: #5a6268;
+}
+
+.btn-eliminar {
+  background-color: #dc3545;
+  margin-left: 5px;
+}
+
+.btn-eliminar:hover {
+  background-color: #bd2130;
+}
+
+/* Alertas de error y éxito */
+.alerta {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border: 1px solid #f5c6cb;
+}
+
+.alerta-exito {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border: 1px solid #c3e6cb;
+}
+
+/* Oculta elementos */
+.oculto {
+  display: none !important;
+}
+
+/* Enlace entre Login y Registro */
+.enlace-alterno {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.enlace-alterno a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.enlace-alterno a:hover {
+  text-decoration: underline;
+}
+
+/* Barra de filtros y tarjetas del catálogo */
+.filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filtros select {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.lista-habitaciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+  background-color: #fafafa;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.etiqueta-disponible {
+  background-color: #28a745;
+}
+
+.etiqueta-ocupada {
+  background-color: #dc3545;
+}
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f8f9fa;
+}
+
+.vacio {
+  text-align: center;
+  color: #777;
+}
+
+/* Ventana modal para reservar */
+.fondo-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caja-modal {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+}
